@@ -1,0 +1,64 @@
+
+=========================================
+      TAREA: 5 ARBOLES SINTACTICOS
+=========================================
+
+ARBOL 1: Cadena "7"
+-------------------
+      Lista
+     /     \
+  digito  Resto_lista
+    |          |
+    7          epsilon
+
+=========================================
+
+ARBOL 2: Cadena "5 + 3"
+-----------------------
+           Lista
+         /       \
+     digito    Resto_lista
+       |       /    |     \
+       5      +   digito  Resto_lista
+                    |          |
+                    3          epsilon
+
+=========================================
+
+ARBOL 3: Cadena "9 - 2"
+-----------------------
+           Lista
+         /       \
+     digito    Resto_lista
+       |       /    |     \
+       9      -   digito  Resto_lista
+                    |          |
+                    2          epsilon
+
+=========================================
+
+ARBOL 4: Cadena "4 + 1 - 8"
+---------------------------
+              Lista
+            /       \
+        digito    Resto_lista
+          |       /    |     \
+          4      +   digito  Resto_lista
+                       |     /    |     \
+                       1    -   digito  Resto_lista
+                                  |          |
+                                  8          epsilon
+
+=========================================
+
+ARBOL 5: Cadena "6 - 2 + 0"
+---------------------------
+              Lista
+            /       \
+        digito    Resto_lista
+          |       /    |     \
+          6      -   digito  Resto_lista
+                       |     /    |     \
+                       2    +   digito  Resto_lista
+                                  |          |
+                                  0          epsilon
